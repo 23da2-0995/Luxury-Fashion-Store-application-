@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "699519523914",
+    "project_id": "luxury-fashion-5e8cc",
+    "storage_bucket": "luxury-fashion-5e8cc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:699519523914:android:d55a0753f10a07cafadab3",
+        "android_client_info": {
+          "package_name": "com.example.project_7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-Z-doejzaHhAHqoojwIllF0V9b5Hd6R4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
